@@ -1,6 +1,5 @@
 # Identifying Areas of Bias in Datasets
-
-Exploring how dataset composition influences machine learning model behavior, and questioning whether the metrics we use to evaluate fairness are sufficient.
+Exploring how dataset composition and model training influences machine learning model behavior, and examining whether the metrics used to evaluate fairness are sufficient and relevant.
 
 ## Why This Research Topic Was Chosen
 Bias in machine learning systems is not only pervasive, but also difficult to detect. When a model is trained on data that encodes sensitive attributes—such as race, sex, or age—it can unintentionally reinforce social inequities. While toolkits for mitigating bias exist, they often have steep learning curves or produce results may not be intuitive to interpret.
